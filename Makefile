@@ -12,10 +12,12 @@
 #   pregen/ is the pregenerated adventure: same mechanism, but its
 #   sections.json runs scripts/roll.py per section, so every make writes
 #   a NEW random pregen (non-deterministic by design)
+#   make metagonist — the Metagonist pack (metagonist/), see
+#   scripts/metagonist/juice-converter.md; not part of `all`
 
 PYTHON ?= python3
 
-.PHONY: all pop smoothie pregen
+.PHONY: all pop smoothie pregen metagonist
 
 all: pop smoothie pregen
 
@@ -27,3 +29,7 @@ smoothie:
 
 pregen:
 	$(PYTHON) scripts/build_pregen.py pregen --all
+
+metagonist:
+	$(PYTHON) scripts/metagonist/test_convert.py
+	$(PYTHON) scripts/metagonist/convert.py

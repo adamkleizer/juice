@@ -28,7 +28,9 @@ tbl: Pop: Name (1d20)
   18: {Pop: Name 1 Start}{Pop: Name 2}{Pop: Name 3 1d10}a
   19: {Pop: Name 1 Start}{Pop: Name 2}{Pop: Name 3 1d10}i
   20: {Pop: Name 1 Start}{Pop: Name 2}{Pop: Name 3 1d10+10}
+```
 
+```lonelog
 tbl: Pop: Name 1 Start (gen-axis)
   1: A
   2: E
@@ -50,7 +52,9 @@ tbl: Pop: Name 1 Start (gen-axis)
   18: Si
   19: Ta
   20: To
+```
 
+```lonelog
 tbl: Pop: Name 1 (gen-axis)
   1: fa
   2: pe
@@ -72,7 +76,9 @@ tbl: Pop: Name 1 (gen-axis)
   18: si
   19: ta
   20: to
+```
 
+```lonelog
 tbl: Pop: Name 2 Start (gen-axis)
   1: Hal
   2: Ris
@@ -94,7 +100,9 @@ tbl: Pop: Name 2 Start (gen-axis)
   18: Ched
   19: Sark
   20: Kic
+```
 
+```lonelog
 tbl: Pop: Name 2 (gen-axis)
   1: hal
   2: ris
@@ -116,7 +124,9 @@ tbl: Pop: Name 2 (gen-axis)
   18: ched
   19: sark
   20: kic
+```
 
+```lonelog
 tbl: Pop: Name 3 (gen-axis)
   1: an
   2: ar

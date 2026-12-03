@@ -14,7 +14,9 @@ tbl: Pop: Location (gen)
   Adjective: Pop: Location Adjective
   Noun: Pop: Location Noun
   => {Dungeon} of {Adjective} {Noun}
+```
 
+```lonelog
 tbl: Pop: Dungeon Type (gen-axis)
   1: Catacombs
   2: Cavern
@@ -26,7 +28,9 @@ tbl: Pop: Dungeon Type (gen-axis)
   8: Depths
   9: Sanctuary
   10: Temple
+```
 
+```lonelog
 tbl: Pop: Location Adjective (gen-axis)
   1: Bloodstained
   2: Chaotic
@@ -38,7 +42,9 @@ tbl: Pop: Location Adjective (gen-axis)
   8: Shrouded
   9: Silent
   10: Unknown
+```
 
+```lonelog
 tbl: Pop: Location Noun (gen-axis)
   1: Blades
   2: Blight

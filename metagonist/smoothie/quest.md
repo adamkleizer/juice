@@ -16,7 +16,9 @@ tbl: Smoothie: Quest Start (gen)
   Time: Smoothie: Start Time
   Emotion: Smoothie: Start Emotion
   => You start your adventure in a {Description} {Settlement} {Location} {Feature}. {Event} {Time}, causing {Emotion}.
+```
 
+```lonelog
 tbl: Smoothie: Quest (gen)
   Trait: Smoothie: Quest Trait
   Person: Smoothie: Quest Person
@@ -29,7 +31,9 @@ tbl: Smoothie: Quest (gen)
   Noun: Smoothie: Quest Noun
   Complication: Smoothie: Quest Complication
   => A {Trait} {Person}, concerned about {Motive}, asks you to {Objective} the {Description} {Focus} in the {Dungeon} of {Adjective} {Noun}, {Complication}.
+```
 
+```lonelog
 tbl: Smoothie: Start Description (gen-axis)
   1: Deserted
   2: Exotic
@@ -37,7 +41,9 @@ tbl: Smoothie: Start Description (gen-axis)
   4: Remote
   5: Rustic
   6: Well Known
+```
 
+```lonelog
 tbl: Smoothie: Start Settlement (gen-axis)
   1: Campsite
   2: Ruin
@@ -45,7 +51,9 @@ tbl: Smoothie: Start Settlement (gen-axis)
   4: Village
   5: Small Town
   6: Large City
+```
 
+```lonelog
 tbl: Smoothie: Start Location (gen-axis)
   1: atop
   2: near
@@ -53,7 +61,9 @@ tbl: Smoothie: Start Location (gen-axis)
   4: overlooking
   5: surrounding
   6: under
+```
 
+```lonelog
 tbl: Smoothie: Start Feature (gen-axis)
   1: a deep pit
   2: a great tree
@@ -61,7 +71,9 @@ tbl: Smoothie: Start Feature (gen-axis)
   4: a tower
   5: a waterfall
   6: the wall
+```
 
+```lonelog
 tbl: Smoothie: Start Event (gen-axis)
   1: A battle
   2: A celebration
@@ -69,7 +81,9 @@ tbl: Smoothie: Start Event (gen-axis)
   4: A journey
   5: A sickness
   6: A theft
+```
 
+```lonelog
 tbl: Smoothie: Start Time (gen-axis)
   1: happened a long time ago
   2: is anticipated
@@ -77,7 +91,9 @@ tbl: Smoothie: Start Time (gen-axis)
   4: occurred today
   5: recently ended
   6: recently started
+```
 
+```lonelog
 tbl: Smoothie: Start Emotion (gen-axis)
   1: Anger
   2: Fear
@@ -85,7 +101,9 @@ tbl: Smoothie: Start Emotion (gen-axis)
   4: Joy
   5: Nostalgia
   6: Panic
+```
 
+```lonelog
 tbl: Smoothie: Quest Trait (gen-axis)
   1: Deceiving
   2: Guarding
@@ -97,7 +115,9 @@ tbl: Smoothie: Quest Trait (gen-axis)
   8: Trading
   9: Trapped
   10: Wounded
+```
 
+```lonelog
 tbl: Smoothie: Quest Person (gen-axis)
   1: Criminal
   2: Entertainer
@@ -109,7 +129,9 @@ tbl: Smoothie: Quest Person (gen-axis)
   8: Ranger
   9: Soldier
   10: Transporter
+```
 
+```lonelog
 tbl: Smoothie: Quest Motive (gen-axis)
   1: Equipment
   2: Experience
@@ -121,7 +143,9 @@ tbl: Smoothie: Quest Motive (gen-axis)
   8: Superiors
   9: Treasure
   10: Wealth
+```
 
+```lonelog
 tbl: Smoothie: Quest Objective (gen-axis)
   1: Attain power from
   2: Destroy
@@ -133,7 +157,9 @@ tbl: Smoothie: Quest Objective (gen-axis)
   8: Protect
   9: Rescue someone from
   10: Steal something from
+```
 
+```lonelog
 tbl: Smoothie: Quest Description (gen-axis)
   1: Abandoned
   2: Astral
@@ -145,7 +171,9 @@ tbl: Smoothie: Quest Description (gen-axis)
   8: Strange
   9: Toxic
   10: Artificial
+```
 
+```lonelog
 tbl: Smoothie: Quest Focus (gen-axis)
   1: Anomaly
   2: Faction
@@ -157,7 +185,9 @@ tbl: Smoothie: Quest Focus (gen-axis)
   8: Remains
   9: Plant
   10: Villain
+```
 
+```lonelog
 tbl: Smoothie: Quest Dungeon (gen-axis)
   1: Catacombs
   2: Cavern
@@ -169,7 +199,9 @@ tbl: Smoothie: Quest Dungeon (gen-axis)
   8: Depths
   9: Sanctuary
   10: Temple
+```
 
+```lonelog
 tbl: Smoothie: Quest Adjective (gen-axis)
   1: Bloodstained
   2: Chaotic
@@ -181,7 +213,9 @@ tbl: Smoothie: Quest Adjective (gen-axis)
   8: Shrouded
   9: Silent
   10: Unknown
+```
 
+```lonelog
 tbl: Smoothie: Quest Noun (gen-axis)
   1: Blades
   2: Blight
@@ -193,7 +227,9 @@ tbl: Smoothie: Quest Noun (gen-axis)
   8: Prophecy
   9: Runes
   10: Terror
+```
 
+```lonelog
 tbl: Smoothie: Quest Complication (gen-axis)
   1: before time expires
   2: before the ritual completes

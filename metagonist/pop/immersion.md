@@ -13,13 +13,17 @@ tbl: Pop: Immersion (gen)
   Emotion: Pop: Immersion Emotion
   Reason: Pop: Immersion Reason
   => You {Sense} {Location} and it causes {Emotion} because {Reason}.
+```
 
+```lonelog
 tbl: Pop: Immersion Sense (gen-axis)
   1-3: see something {Pop: Sight}
   4-6: hear something {Pop: Sound}
   7-8: smell something {Pop: Smell}
   9-10: feel something {Pop: Touch}
+```
 
+```lonelog
 tbl: Pop: Sight (gen-axis)
   1: Broken
   2: Colorful
@@ -31,7 +35,9 @@ tbl: Pop: Sight (gen-axis)
   8: Round
   9: Shiny
   10: Written
+```
 
+```lonelog
 tbl: Pop: Sound (gen-axis)
   1: Dripping
   2: Fire
@@ -43,7 +49,9 @@ tbl: Pop: Sound (gen-axis)
   8: Silence
   9: Talking
   10: Wind
+```
 
+```lonelog
 tbl: Pop: Smell (gen-axis)
   1: Alcohol
   2: Blood
@@ -55,7 +63,9 @@ tbl: Pop: Smell (gen-axis)
   8: Leather
   9: Oil
   10: Soil
+```
 
+```lonelog
 tbl: Pop: Touch (gen-axis)
   1: Cold
   2: Damp
@@ -67,7 +77,9 @@ tbl: Pop: Touch (gen-axis)
   8: Smooth
   9: Sticky
   10: Warm
+```
 
+```lonelog
 tbl: Pop: Immersion Location (gen-axis)
   1: Above
   2: Behind
@@ -79,7 +91,9 @@ tbl: Pop: Immersion Location (gen-axis)
   8: Next To You
   9: On The Ground
   10: Under
+```
 
+```lonelog
 tbl: Pop: Immersion Emotion (gen-axis)
   1: Anger
   2: Clarity
@@ -91,7 +105,9 @@ tbl: Pop: Immersion Emotion (gen-axis)
   8: Joy
   9: Nostalgia
   10: Panic
+```
 
+```lonelog
 tbl: Pop: Immersion Reason (gen-axis)
   1: help is on the way
   2: it is getting closer

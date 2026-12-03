@@ -13,7 +13,9 @@ tbl: Pop: Settlement Name (gen)
   First: Pop: Settlement Name First
   Second: Pop: Settlement Name Second
   => {First}{Second}
+```
 
+```lonelog
 tbl: Pop: Establishment (1d10)
   1: Stable
   2: Tavern
@@ -25,7 +27,9 @@ tbl: Pop: Establishment (1d10)
   8: Temple
   9: Guild Hall
   10: Magic Shop
+```
 
+```lonelog
 tbl: Pop: Artisan (1d10)
   1: Artist
   2: Baker
@@ -37,7 +41,9 @@ tbl: Pop: Artisan (1d10)
   8: Apothecary
   9: Jeweler
   10: Scribe
+```
 
+```lonelog
 tbl: Pop: News (1d10)
   1: War
   2: Sickness
@@ -49,7 +55,9 @@ tbl: Pop: News (1d10)
   8: Mail
   9: Sale
   10: Celebration
+```
 
+```lonelog
 tbl: Pop: Settlement Name First (gen-axis)
   1: Frost
   2: High
@@ -61,7 +69,9 @@ tbl: Pop: Settlement Name First (gen-axis)
   8: Sword
   9: Thorn
   10: Wolf
+```
 
+```lonelog
 tbl: Pop: Settlement Name Second (gen-axis)
   1: crest
   2: fall

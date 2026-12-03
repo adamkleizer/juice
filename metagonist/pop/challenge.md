@@ -13,21 +13,27 @@ tbl: Pop: Challenge (gen)
   Action: Pop: Challenge Action
   Target: Pop: Challenge Target
   => Use {Skill} to overcome {Obstacle} in order to {Action} {Target}.
+```
 
+```lonelog
 tbl: Pop: Physical Challenge (gen)
   Skill: Pop: Physical Skill
   Obstacle: Pop: Challenge Obstacle
   Action: Pop: Challenge Action
   Target: Pop: Challenge Target
   => Use {Skill} to overcome {Obstacle} in order to {Action} {Target}.
+```
 
+```lonelog
 tbl: Pop: Mental Challenge (gen)
   Skill: Pop: Mental Skill
   Obstacle: Pop: Challenge Obstacle
   Action: Pop: Challenge Action
   Target: Pop: Challenge Target
   => Use {Skill} to overcome {Obstacle} in order to {Action} {Target}.
+```
 
+```lonelog
 tbl: Pop: Skill (1d20)
   1: Medicine
   2: Survival
@@ -49,7 +55,9 @@ tbl: Pop: Skill (1d20)
   18: Arcana
   19: History
   20: Insight
+```
 
+```lonelog
 tbl: Pop: Physical Skill (1d10)
   1: Medicine
   2: Survival
@@ -61,7 +69,9 @@ tbl: Pop: Physical Skill (1d10)
   8: Stealth
   9: Acrobatics
   10: Athletics
+```
 
+```lonelog
 tbl: Pop: Mental Skill (1d10)
   1: Tool
   2: Nature
@@ -73,7 +83,9 @@ tbl: Pop: Mental Skill (1d10)
   8: Arcana
   9: History
   10: Insight
+```
 
+```lonelog
 tbl: Pop: Challenge Obstacle (gen-axis)
   1: a barrier
   2: a cipher
@@ -85,7 +97,9 @@ tbl: Pop: Challenge Obstacle (gen-axis)
   8: the terrain
   9: a trap
   10: a vital link
+```
 
+```lonelog
 tbl: Pop: Challenge Action (gen-axis)
   1: alter
   2: bypass
@@ -97,7 +111,9 @@ tbl: Pop: Challenge Action (gen-axis)
   8: secure
   9: seize
   10: weaken
+```
 
+```lonelog
 tbl: Pop: Challenge Target (gen-axis)
   1: an advantage
   2: the area

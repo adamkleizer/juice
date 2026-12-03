@@ -12,7 +12,9 @@ tbl: Smoothie: Name (gen)
   Second: Smoothie: Name 2
   Third: Smoothie: Name 3
   => {First}{Second}{Third}
+```
 
+```lonelog
 tbl: Smoothie: Name 1 (gen-axis)
   1: A
   2: E
@@ -34,7 +36,9 @@ tbl: Smoothie: Name 1 (gen-axis)
   18: Si
   19: Ta
   20: To
+```
 
+```lonelog
 tbl: Smoothie: Name 2 (gen-axis)
   1: hal
   2: ris
@@ -56,7 +60,9 @@ tbl: Smoothie: Name 2 (gen-axis)
   18: ched
   19: sark
   20: kic
+```
 
+```lonelog
 tbl: Smoothie: Name 3 (gen-axis)
   1: an
   2: ar

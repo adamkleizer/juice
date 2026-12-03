@@ -14,7 +14,9 @@ tbl: Pop: Yes/No (1d6)
   4: Yes, but ...
   5: Yes, because ...
   6: Yes, and ...
+```
 
+```lonelog
 tbl: Pop: Next Scene (1d6)
   1: Alter (Add): add a symbol (roll Pop: Symbol)
   2: Normal (Expected)

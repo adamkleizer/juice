@@ -11,19 +11,25 @@ tbl: Pop: Wilderness Start (gen)
   Description: Pop: Wilderness Description
   Environment: Pop: Environment
   => {Description} {Environment}
+```
 
+```lonelog
 tbl: Pop: Next Wilderness Area Early (gen)
   Ladder: Pop: Ladder
   Description: Pop: Wilderness Description
   Encounter: Pop: Wilderness Encounter 2d10kl1
   => {Ladder}, {Description}. Encounter: {Encounter}.
+```
 
+```lonelog
 tbl: Pop: Next Wilderness Area Late (gen)
   Ladder: Pop: Ladder
   Description: Pop: Wilderness Description
   Encounter: Pop: Wilderness Encounter 2d10kh1
   => {Ladder}, {Description}. Encounter: {Encounter}.
+```
 
+```lonelog
 tbl: Pop: Environment (1d10)
   1: Arctic
   2: Mountains
@@ -35,7 +41,9 @@ tbl: Pop: Environment (1d10)
   8: Water Feature
   9: Coast
   10: Desert
+```
 
+```lonelog
 tbl: Pop: Wilderness Encounter (1d10)
   1: Natural Hazard
   2: Weather
@@ -47,7 +55,9 @@ tbl: Pop: Wilderness Encounter (1d10)
   8: Settlement (roll Pop: Settlement Name) / Camp
   9: Destination / Dungeon (roll Pop: Dungeon Early)
   10: Advance Plot
+```
 
+```lonelog
 tbl: Pop: Wilderness Description (gen-axis)
   1: Exotic
   2: Haunted
@@ -59,7 +69,9 @@ tbl: Pop: Wilderness Description (gen-axis)
   8: Verdant
   9: Dying
   10: Weathered
+```
 
+```lonelog
 tbl: Pop: Wilderness Feature (gen-axis)
   1: Bones
   2: Bridge
@@ -71,7 +83,9 @@ tbl: Pop: Wilderness Feature (gen-axis)
   8: Spring
   9: Tracks
   10: Well
+```
 
+```lonelog
 tbl: Pop: Ladder (gen-axis)
   1: Move Up 2
   2: Move Up 1

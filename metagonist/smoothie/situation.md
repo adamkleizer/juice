@@ -14,7 +14,9 @@ tbl: Smoothie: Situation (gen)
   Subject: Smoothie: Situation Subject
   Situation: Smoothie: Situation Prompt
   => {Atmosphere} {Location}, {Action} {Subject} {Situation}
+```
 
+```lonelog
 tbl: Smoothie: Atmosphere (gen-axis)
   1: A colorful glow pulses
   2: A faint movement catches your eye
@@ -36,7 +38,9 @@ tbl: Smoothie: Atmosphere (gen-axis)
   18: Water pools
   19: Webs cling to every surface
   20: Whispers are heard
+```
 
+```lonelog
 tbl: Smoothie: Situation Location (gen-axis)
   1: around the corner
   2: at the edge
@@ -58,7 +62,9 @@ tbl: Smoothie: Situation Location (gen-axis)
   18: to the side
   19: where you came from
   20: within arms reach
+```
 
+```lonelog
 tbl: Smoothie: Situation Action (gen-axis)
   1: barring access to
   2: concealing
@@ -80,7 +86,9 @@ tbl: Smoothie: Situation Action (gen-axis)
   18: suggesting
   19: uncovering
   20: warning of
+```
 
+```lonelog
 tbl: Smoothie: Situation Subject (gen-axis)
   1: a beckoning passage.
   2: a cairn.
@@ -102,7 +110,9 @@ tbl: Smoothie: Situation Subject (gen-axis)
   18: signs of pursuit.
   19: smoke rising.
   20: unstable ground.
+```
 
+```lonelog
 tbl: Smoothie: Situation Prompt (gen-axis)
   1: A chase begins.
   2: A shorcut is offered, will you take it?

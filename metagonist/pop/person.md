@@ -14,7 +14,9 @@ tbl: Pop: NPC (gen)
   Person: Pop: Person
   Motive: Pop: Person Motive
   => A {Trait} {Person}, concerned about {Motive}
+```
 
+```lonelog
 tbl: Pop: Person Trait (gen-axis)
   1: Deceiving
   2: Guarding
@@ -26,7 +28,9 @@ tbl: Pop: Person Trait (gen-axis)
   8: Trading
   9: Trapped
   10: Wounded
+```
 
+```lonelog
 tbl: Pop: Person (gen-axis)
   1: Criminal
   2: Entertainer
@@ -38,7 +42,9 @@ tbl: Pop: Person (gen-axis)
   8: Ranger
   9: Soldier
   10: Transporter
+```
 
+```lonelog
 tbl: Pop: Person Motive (gen-axis)
   1: Equipment
   2: Experience

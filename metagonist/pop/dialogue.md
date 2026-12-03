@@ -13,7 +13,9 @@ tbl: Pop: Dialogue (gen)
   Subject: Pop: Dialogue Subject
   Subtext: Pop: Dialogue Subtext
   => Their {Tone} {Response} concerns {Subject} and suggests {Subtext}.
+```
 
+```lonelog
 tbl: Pop: Dialogue Tone (gen-axis)
   1: Hostile
   2: Suspicious
@@ -25,7 +27,9 @@ tbl: Pop: Dialogue Tone (gen-axis)
   8: Warm
   9: Eager
   10: Trusting
+```
 
+```lonelog
 tbl: Pop: Dialogue Response (gen-axis)
   1: Threat
   2: Refusal
@@ -37,7 +41,9 @@ tbl: Pop: Dialogue Response (gen-axis)
   8: Offer
   9: Agreement
   10: Revelation
+```
 
+```lonelog
 tbl: Pop: Dialogue Subject (gen-axis)
   1: Your weakness
   2: A danger
@@ -49,7 +55,9 @@ tbl: Pop: Dialogue Subject (gen-axis)
   8: The relationship
   9: An opportunity
   10: Your goal
+```
 
+```lonelog
 tbl: Pop: Dialogue Subtext (gen-axis)
   1: Malice
   2: Distrust

@@ -11,12 +11,16 @@ tbl: Smoothie: Wilderness (gen)
   Description: Smoothie: Wilderness Description
   Environment: Smoothie: Wilderness Environment
   => You enter {Description} {Environment}.
+```
 
+```lonelog
 tbl: Smoothie: Dungeon (gen)
   Description: Smoothie: Dungeon Description
   Area: Smoothie: Dungeon Area
   => You find {Description} {Area}.
+```
 
+```lonelog
 tbl: Smoothie: Wilderness Description (gen-axis)
   1: a desolate
   2: a familiar
@@ -38,7 +42,9 @@ tbl: Smoothie: Wilderness Description (gen-axis)
   18: an exotic
   19: an overgrown
   20: an unexplored
+```
 
+```lonelog
 tbl: Smoothie: Wilderness Environment (gen-axis)
   1: frozen tundra
   2: chilly expanse
@@ -60,7 +66,9 @@ tbl: Smoothie: Wilderness Environment (gen-axis)
   18: sandy beach
   19: coastal scrubland
   20: arid desert
+```
 
+```lonelog
 tbl: Smoothie: Dungeon Description (gen-axis)
   1: a branching
   2: a circular
@@ -82,7 +90,9 @@ tbl: Smoothie: Dungeon Description (gen-axis)
   18: a webbed
   19: an echoing
   20: an overgrown
+```
 
+```lonelog
 tbl: Smoothie: Dungeon Area (gen-axis)
   1: atrium with 3 exits
   2: bridge

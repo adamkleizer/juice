@@ -19,20 +19,26 @@ tbl: Pop: Quest (gen)
   Noun: Pop: Location Noun
   Complication: Pop: Quest Complication
   => A {Trait} {Person}, concerned about {Motive}, asks you to {Objective} the {Description} {Focus} in the {Dungeon} of {Adjective} {Noun}, {Complication}.
+```
 
+```lonelog
 tbl: Pop: Side Quest (gen)
   Objective: Pop: Quest Objective
   Description: Pop: Quest Description
   Focus: Pop: Quest Focus
   => {Objective} the {Description} {Focus}.
+```
 
+```lonelog
 tbl: Pop: Quest with Complication (gen)
   Objective: Pop: Quest Objective
   Description: Pop: Quest Description
   Focus: Pop: Quest Focus
   Complication: Pop: Quest Complication
   => {Objective} the {Description} {Focus}, {Complication}.
+```
 
+```lonelog
 tbl: Pop: Quest Objective (gen-axis)
   1: Attain power from
   2: Destroy
@@ -44,7 +50,9 @@ tbl: Pop: Quest Objective (gen-axis)
   8: Protect
   9: Rescue someone from
   10: Steal something from
+```
 
+```lonelog
 tbl: Pop: Quest Description (gen-axis)
   1: Abandoned
   2: Artificial
@@ -56,7 +64,9 @@ tbl: Pop: Quest Description (gen-axis)
   8: Hidden
   9: Strange
   10: Toxic
+```
 
+```lonelog
 tbl: Pop: Quest Focus (gen-axis)
   1: Anomaly
   2: Faction
@@ -68,7 +78,9 @@ tbl: Pop: Quest Focus (gen-axis)
   8: Remains
   9: Plant
   10: Villain
+```
 
+```lonelog
 tbl: Pop: Quest Complication (gen-axis)
   1: before time expires
   2: before the ritual completes

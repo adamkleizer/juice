@@ -11,7 +11,9 @@ tbl: Smoothie: Conversation (gen)
   Information: Smoothie: Conversation Information
   Subject: Smoothie: Conversation Subject
   => They are talking about {Information} {Subject}.
+```
 
+```lonelog
 tbl: Smoothie: Conversation Information (gen-axis)
   1: a financial gain involving
   2: a financial loss involving
@@ -33,7 +35,9 @@ tbl: Smoothie: Conversation Information (gen-axis)
   18: the location of
   19: the reputation of
   20: the weaknesses of
+```
 
+```lonelog
 tbl: Smoothie: Conversation Subject (gen-axis)
   1: a dangerous place
   2: a distant location

@@ -13,12 +13,16 @@ tbl: Pop: Dungeon Early (gen)
   Next Area: Pop: Next Area 2d10kl1
   Encounter: Pop: Dungeon Encounter 2d10kl1
   => {Next Area}. Encounter: {Encounter}.
+```
 
+```lonelog
 tbl: Pop: Dungeon Late (gen)
   Next Area: Pop: Next Area 2d10kh1
   Encounter: Pop: Dungeon Encounter 2d10kh1
   => {Next Area}. Encounter: {Encounter}.
+```
 
+```lonelog
 tbl: Pop: Next Area (1d10)
   1: Passage: {Pop: Dungeon Passage}
   2: Small Chamber w/ 3 Exits
@@ -30,7 +34,9 @@ tbl: Pop: Next Area (1d10)
   8: Secret Exit / Stairs
   9: Connection to Previous Area
   10: Passage: {Pop: Dungeon Passage}
+```
 
+```lonelog
 tbl: Pop: Dungeon Encounter (1d10)
   1: Natural Hazard
   2: Safety
@@ -42,7 +48,9 @@ tbl: Pop: Dungeon Encounter (1d10)
   8: Feature: {Pop: Dungeon Feature}
   9: Treasure: {Pop: Treasure}
   10: Objective / Clue
+```
 
+```lonelog
 tbl: Pop: Dungeon Passage (gen-axis)
   1: 4-way Intersection
   2: T Intersection
@@ -54,7 +62,9 @@ tbl: Pop: Dungeon Passage (gen-axis)
   8: Sloped
   9: Small Crawlspace
   10: Bridge
+```
 
+```lonelog
 tbl: Pop: Dungeon Feature (gen-axis)
   1: Armory
   2: Fountain

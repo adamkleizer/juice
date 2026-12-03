@@ -95,7 +95,7 @@ class Article:
     path: str                     # relative to OUT, e.g. "pop/quest.md"
     title: str
     defs: list                    # Table and Gen, in card order
-    intro: str = ""               # prose before the card
+    intro: str = ""               # prose before the definitions
     sections: list = field(default_factory=list)   # [(instructions section path, [Il|None], text replacements)]
     extra: str = ""               # prose after the Juice sections
     rolls: list = field(default_factory=list)      # extra (request, description) lines
@@ -940,12 +940,8 @@ def render_article(pack, a):
     parts = [front_matter(a.path, a.title), ""]
     if a.intro:
         parts += [a.intro, ""]
-    card = []
-    for d in a.defs:
-        if card:
-            card.append("")
-        card += definition_lines(d)
-    parts += [lonelog(card), ""]
+    for d in a.defs:              # one block per table and generator
+        parts += [lonelog(definition_lines(d)), ""]
 
     rolls = [(f"tbl: {d.name} =?", d.desc) for d in a.defs
              if isinstance(d, Gen) or not d.axis] + a.rolls

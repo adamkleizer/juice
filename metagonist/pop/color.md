@@ -28,7 +28,9 @@ tbl: Pop: Color (1d20)
   18: Worn Leather
   19: Weathered Sand
   20: Divine Pearl
+```
 
+```lonelog
 tbl: Pop: Color + Symbol (gen)
   Color: Pop: Color
   Symbol: Pop: Symbol

@@ -81,8 +81,8 @@ smoothie/<table>.md
 
 ## Metagonist notation the converter writes
 
-Everything rollable goes inside a fenced block whose info string is exactly `lonelog`. A block that only defines tables
-and generators renders as an oracle card. The prose (instructions, examples) goes outside the block, as Markdown.
+Everything rollable goes inside a fenced block whose info string is exactly `lonelog`. Every table and every generator
+gets its own block, and a block that only defines one renders as an oracle card. The prose (instructions, examples) goes outside the block, as Markdown.
 
 **Table.** An indented entry per row. Entries must cover the base expression without gaps or overlaps.
 

@@ -11,7 +11,9 @@ tbl: Pop: Inspiration (gen)
   First: Pop: Inspiration Word 1
   Second: Pop: Inspiration Word 2
   => {First} {Second}
+```
 
+```lonelog
 tbl: Pop: Symbol (1d20)
   1: Arrow
   2: Beetle
@@ -33,7 +35,9 @@ tbl: Pop: Symbol (1d20)
   18: Skull
   19: Snake
   20: Spider
+```
 
+```lonelog
 tbl: Pop: Inspiration Word 1 (gen-axis)
   1: Ancient
   2: Artificial
@@ -55,7 +59,9 @@ tbl: Pop: Inspiration Word 1 (gen-axis)
   18: Specialized
   19: Transform
   20: Weakened
+```
 
+```lonelog
 tbl: Pop: Inspiration Word 2 (gen-axis)
   1: Assistance
   2: Attention

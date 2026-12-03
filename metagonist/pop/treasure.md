@@ -14,7 +14,9 @@ tbl: Pop: Treasure (1d6)
   4: Accessory: {Pop: Accessory Quality} {Pop: Accessory Material} {Pop: Accessory Type}
   5: Weapon: {Pop: Weapon Quality} {Pop: Weapon Material} {Pop: Weapon Type}
   6: Armor: {Pop: Armor Quality} {Pop: Armor Material} {Pop: Armor Type}
+```
 
+```lonelog
 tbl: Pop: Trinket Quality (gen-axis)
   1: Broken
   2: Damaged
@@ -22,7 +24,9 @@ tbl: Pop: Trinket Quality (gen-axis)
   4: Simple
   5: Exceptional
   6: Magic
+```
 
+```lonelog
 tbl: Pop: Trinket Material (gen-axis)
   1: Wood
   2: Bone
@@ -30,7 +34,9 @@ tbl: Pop: Trinket Material (gen-axis)
   4: Silver
   5: Gold
   6: Gem
+```
 
+```lonelog
 tbl: Pop: Trinket Type (gen-axis)
   1: Toy/Game
   2: Bottle
@@ -38,7 +44,9 @@ tbl: Pop: Trinket Type (gen-axis)
   4: Charm
   5: Tool
   6: Key
+```
 
+```lonelog
 tbl: Pop: Treasure Quality (gen-axis)
   1: Dusty
   2: Worn
@@ -46,7 +54,9 @@ tbl: Pop: Treasure Quality (gen-axis)
   4: Fine
   5: New
   6: Ornate
+```
 
+```lonelog
 tbl: Pop: Treasure Container (gen-axis)
   1: None
   2: Pouch
@@ -54,7 +64,9 @@ tbl: Pop: Treasure Container (gen-axis)
   4: Satchel
   5: Crate
   6: Chest
+```
 
+```lonelog
 tbl: Pop: Treasure Contents (gen-axis)
   1: Food
   2: Art
@@ -62,7 +74,9 @@ tbl: Pop: Treasure Contents (gen-axis)
   4: Silver Coins
   5: Gold Coins
   6: Gems
+```
 
+```lonelog
 tbl: Pop: Document Type (gen-axis)
   1: Song
   2: Picture
@@ -70,7 +84,9 @@ tbl: Pop: Document Type (gen-axis)
   4: Scroll
   5: Journal
   6: Book
+```
 
+```lonelog
 tbl: Pop: Document Content (gen-axis)
   1: Lewd
   2: Common
@@ -78,7 +94,9 @@ tbl: Pop: Document Content (gen-axis)
   4: Prophecy
   5: Arcane
   6: Forbidden
+```
 
+```lonelog
 tbl: Pop: Document Subject (gen-axis)
   1: Religion
   2: Art
@@ -86,7 +104,9 @@ tbl: Pop: Document Subject (gen-axis)
   4: Creatures
   5: History
   6: Magic
+```
 
+```lonelog
 tbl: Pop: Accessory Quality (gen-axis)
   1: Ruined
   2: Crude
@@ -94,7 +114,9 @@ tbl: Pop: Accessory Quality (gen-axis)
   4: Fine
   5: Crafted
   6: Magic
+```
 
+```lonelog
 tbl: Pop: Accessory Material (gen-axis)
   1: Wood
   2: Bone
@@ -102,7 +124,9 @@ tbl: Pop: Accessory Material (gen-axis)
   4: Silver
   5: Gold
   6: Gem
+```
 
+```lonelog
 tbl: Pop: Accessory Type (gen-axis)
   1: Headpiece
   2: Emblem
@@ -110,7 +134,9 @@ tbl: Pop: Accessory Type (gen-axis)
   4: Bracelet
   5: Necklace
   6: Ring
+```
 
+```lonelog
 tbl: Pop: Weapon Quality (gen-axis)
   1: Broken
   2: Improvised
@@ -118,7 +144,9 @@ tbl: Pop: Weapon Quality (gen-axis)
   4: Simple
   5: Martial
   6: Masterwork
+```
 
+```lonelog
 tbl: Pop: Weapon Material (gen-axis)
   1: Wood
   2: Bone
@@ -126,7 +154,9 @@ tbl: Pop: Weapon Material (gen-axis)
   4: Silver
   5: Mithral
   6: Adamantine
+```
 
+```lonelog
 tbl: Pop: Weapon Type (gen-axis)
   1: Axe/Hammer
   2: Halberd/Spear
@@ -134,7 +164,9 @@ tbl: Pop: Weapon Type (gen-axis)
   4: Staff/Wand
   5: Bow
   6: Exotic
+```
 
+```lonelog
 tbl: Pop: Armor Quality (gen-axis)
   1: Broken
   2: Improvised
@@ -142,7 +174,9 @@ tbl: Pop: Armor Quality (gen-axis)
   4: Simple
   5: Fine
   6: Masterwork
+```
 
+```lonelog
 tbl: Pop: Armor Material (gen-axis)
   1: Cloth
   2: Leather
@@ -150,7 +184,9 @@ tbl: Pop: Armor Material (gen-axis)
   4: Steel
   5: Mithral
   6: Adamantine
+```
 
+```lonelog
 tbl: Pop: Armor Type (gen-axis)
   1: Headpiece
   2: Bottom
